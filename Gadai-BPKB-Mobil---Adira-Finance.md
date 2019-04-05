@@ -1,12 +1,12 @@
 Welcome to the gadai-bpkb-mobil wiki!
 
-Dapatkan Pinjaman Dana Cepat Paling Tinggi Hanya Dengan **[Gadai BPKB Mobil](http://www.adirapinjamandana.com/)** dan Harga Mobil Bekas Paling Murah hanya di ADIRA FINANCE
+Dapatkan Pinjaman Dana Cepat Paling Tinggi Hanya Dengan **[Gadai BPKB Mobil](https://www.kreditpinjamandana.com/)** dan Harga Mobil Bekas Paling Murah hanya di ADIRA FINANCE
 
-PT. Adira Dinamika Multi Finance Tbk (Adira Finance) telah dipercaya sebagai perusahaan pembiayaan terbesar saat ini untuk berbagai merk otomotif / mobil bekas di Indonesia, termasuk juga dalam penyediaan **[pinjaman dana tunai](http://www.adirapinjamandana.com/)** hanya dengan gadai bpkb mobil.
+PT. Adira Dinamika Multi Finance Tbk (Adira Finance) telah dipercaya sebagai perusahaan pembiayaan terbesar saat ini untuk berbagai merk otomotif / mobil bekas di Indonesia, termasuk juga dalam penyediaan **[pinjaman dana tunai](https://www.kreditpinjamandana.com/)** hanya dengan gadai bpkb mobil.
 
-Didukung perkembangan industri otomotif Indonesia yang cukup signifikan dan dengan pengalaman di bidang pembiayaan untuk Kredit Mobil Bekas dengan berbagai merk dan penyediaan pinjaman dana dengan jaminan bpkb mobil. Dan untuk memenuhi kebutuhan konsumen, **[Adira Finance](http://www.adirapinjamandana.com/)** memiliki dua produk unggulan yaitu Maxi Tunai dan Maxi Bursa.
+Didukung perkembangan industri otomotif Indonesia yang cukup signifikan dan dengan pengalaman di bidang pembiayaan untuk Kredit Mobil Bekas dengan berbagai merk dan penyediaan pinjaman dana dengan jaminan bpkb mobil. Dan untuk memenuhi kebutuhan konsumen, **[Adira Finance](https://www.kreditpinjamandana.com/)** memiliki dua produk unggulan yaitu Maxi Tunai dan Maxi Bursa.
 
-Maxi tunai yaitu produk pinjaman dana cepat dengan jaminan bpkb mobil dan Maxi Bursa yaitu, pembelian Mobil perorangan dengan sistem kredit. Keunggulan kami bila dibandingkan dengan perusahaan lainnya adalah :
+Maxi tunai yaitu produk pinjaman dana cepat dengan **[jaminan bpkb mobil](https://www.kreditpinjamandana.com/)** dan Maxi Bursa yaitu, pembelian Mobil perorangan dengan sistem kredit. Keunggulan kami bila dibandingkan dengan perusahaan lainnya adalah :
 
 Keunggulan :  
                                                                     
